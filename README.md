@@ -74,18 +74,6 @@ python lms_prototype.py
 
 > Update the file name and add any required arguments or audio device setup.
 
-## Project Structure
-
-```
-.
-├── lms_prototype.py   # 2-mic LMS adaptive filter (sounddevice)
-├── models/            # Conv-TasNet / DCCRN model definitions
-├── train/             # PyTorch training scripts
-├── deploy/            # TensorRT export and inference
-└── README.md
-```
-
-> Adjust this tree to match the repository's actual layout.
 
 ## Roadmap
 
