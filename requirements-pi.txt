@@ -1,0 +1,6 @@
+# Raspberry Pi 4 runtime (inference only - no full TensorFlow needed)
+numpy
+scipy
+soundfile
+sounddevice
+tflite-runtime

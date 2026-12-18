@@ -1,0 +1,7 @@
+# Training / evaluation (laptop or desktop)
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+tensorflow>=2.16        # CPU build is enough (tensorflow-cpu)
+pystoi>=0.4             # optional: STOI in anc.evaluate
+pytest>=8
